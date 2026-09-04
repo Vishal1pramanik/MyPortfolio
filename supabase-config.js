@@ -1,0 +1,2 @@
+const SUPABASE_URL = "https://fpurhkgbuiosjnmydvbe.supabase.co";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZwdXJoa2didWlvc2pubXlkdmJlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODg1Mzk2OTAsImV4cCI6MjEwNDExNTY5MH0.hZ7PfObedR2QREK7KLz24GG2AD-HYXOz4728yAi8g3o";
