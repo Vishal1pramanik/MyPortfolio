@@ -1208,11 +1208,6 @@ ul { list-style: none; }
     transition: var(--transition);
 }
 
-.skill-icon-wrap > *,
-.tool-icon > * {
-    color: var(--accent-light) !important;
-}
-
 .skill-card:hover .skill-icon-wrap {
     background: rgba(159, 45, 62, 0.16);
 }
