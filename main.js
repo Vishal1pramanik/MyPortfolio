@@ -97,7 +97,7 @@
         draw() {
             ctx.beginPath();
             ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(99,102,241,${this.alpha})`;
+            ctx.fillStyle = `rgba(159,45,62,${this.alpha})`;
             ctx.fill();
         }
     }
@@ -116,7 +116,7 @@
                     ctx.beginPath();
                     ctx.moveTo(particles[i].x, particles[i].y);
                     ctx.lineTo(particles[j].x, particles[j].y);
-                    ctx.strokeStyle = `rgba(99,102,241,${0.08 * (1 - dist / 100)})`;
+                    ctx.strokeStyle = `rgba(159,45,62,${0.08 * (1 - dist / 100)})`;
                     ctx.lineWidth = 0.5;
                     ctx.stroke();
                 }
