@@ -737,8 +737,8 @@ ul { list-style: none; }
 
 .image-glow {
     position: absolute;
-    width: 350px;
-    height: 350px;
+    width: 390px;
+    height: 390px;
     background: var(--accent-subtle);
     border: 1px solid var(--border-hover);
     border-radius: 50%;
@@ -752,8 +752,8 @@ ul { list-style: none; }
 
 .profile-circle {
     position: relative;
-    width: 400px;
-    height: 400px;
+    width: 440px;
+    height: 440px;
     border-radius: 50%;
     border: 2px solid var(--border-hover);
     overflow: hidden;
@@ -2268,13 +2268,13 @@ footer {
     }
 
     .profile-circle {
-        width: 300px;
-        height: 300px;
+        width: 330px;
+        height: 330px;
     }
 
     .image-glow {
-        width: 250px;
-        height: 250px;
+        width: 290px;
+        height: 290px;
     }
 
     .projects-grid {
@@ -2319,8 +2319,8 @@ footer {
     .primary-btn, .secondary-btn { justify-content: center; }
 
     .profile-circle {
-        width: 240px;
-        height: 240px;
+        width: 260px;
+        height: 260px;
     }
 
     .philosophy-cards { grid-template-columns: 1fr; }
