@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="96" viewBox="0 0 440 96">
+  <circle cx="44" cy="48" r="34" fill="none" stroke="#d4af37" stroke-width="2"/>
+  <path d="M25 40l8 7 11-15 11 15 8-7-5 23H30z" fill="none" stroke="#d4af37" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  <path d="M31 57h26" stroke="#d4af37" stroke-linecap="round" stroke-width="2"/>
+  <text x="94" y="52" fill="#f8f6f0" font-family="Georgia, serif" font-size="38" font-weight="700">VIP</text>
+  <text x="165" y="52" fill="#d4af37" font-family="Arial, sans-serif" font-size="34" font-weight="400">MARKET</text>
+  <text x="96" y="72" fill="#b9b5aa" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2">HAUTE COUTURE &amp; LIVING</text>
+</svg>

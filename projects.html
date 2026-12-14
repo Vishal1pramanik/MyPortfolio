@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projects by Vishal Pramanik — Aspiring Full-Stack Developer. View all projects including ViP Market, FindBack, ClipForge AI and more.">
+    <meta name="description" content="Projects by Vishal Pramanik — Aspiring Full-Stack Developer. View selected work including ViP Market, CampusLoop digital marketplace, and more.">
     <title>Projects | Vishal Pramanik</title>
     <link rel="icon" type="image/png" href="assets/Logo.png">
     <link rel="stylesheet" href="style.css">
@@ -27,7 +27,9 @@
             <a href="index.html#about">About</a>
             <a href="index.html#skills">Skills</a>
             <a href="projects.html" class="active">Projects</a>
+            <a href="#github-projects">GitHub</a>
             <a href="index.html#experience">Journey</a>
+            <a href="Certification/index.html">Certifications</a>
             <a href="index.html#contact">Contact</a>
         </nav>
         <div class="nav-actions">
@@ -51,6 +53,7 @@
         <a href="index.html#about" class="mobile-nav-link">About</a>
         <a href="index.html#skills" class="mobile-nav-link">Skills</a>
         <a href="projects.html" class="mobile-nav-link">Projects</a>
+        <a href="#github-projects" class="mobile-nav-link">GitHub</a>
         <a href="index.html#experience" class="mobile-nav-link">Journey</a>
         <a href="index.html#contact" class="mobile-nav-link">Contact</a>
         <a href="https://vishal1pramanik.github.io/My-Resume/" target="_blank" class="mobile-nav-cv">Download CV</a>
@@ -62,17 +65,16 @@
     <!-- Project Hero -->
     <section class="project-hero" style="padding: 160px 0 90px; border-bottom: 1px solid var(--border);">
         <div class="container">
-            <a href="index.html" style="display: inline-flex; align-items: center; gap: 8px; color: var(--text-secondary); font-size: 13px; margin-bottom: 48px; transition: color 0.25s;" onmouseover="this.style.color='var(--accent-light)'" onmouseout="this.style.color='var(--text-secondary)'">
+            <a href="index.html" style="display: inline-flex; align-items: center; gap: 8px; color: var(--text-secondary); font-size: 14px; margin-bottom: 48px; transition: color 0.25s;" onmouseover="this.style.color='var(--accent-light)'" onmouseout="this.style.color='var(--text-secondary)'">
                 ← Back to portfolio
             </a>
             <p class="eyebrow">SELECTED WORK</p>
-            <h1 style="font-size: clamp(44px, 7vw, 88px); font-weight: 700; letter-spacing: -3px; line-height: 1.0; margin-top: 12px;">
+            <h1 style="font-size: clamp(46px, 7vw, 90px); font-weight: 700; letter-spacing: -3px; line-height: 1.0; margin-top: 12px;">
                 Projects built with
                 <span style="color: var(--accent-light);">purpose.</span>
             </h1>
-            <p style="max-width: 560px; margin-top: 24px; color: var(--text-secondary); font-size: 18px; line-height: 1.8;">
-                A collection of projects at various stages — from academic exercises to full-stack applications
-                actively in development.
+            <p style="max-width: 560px; margin-top: 24px; color: var(--text-secondary); font-size: 19px; line-height: 1.8;">
+                All six featured projects are live. Browse their demos and the remaining public GitHub repositories.
             </p>
         </div>
     </section>
@@ -84,11 +86,8 @@
 
                 <!-- ViP Market -->
                 <article class="project-card reveal">
-                    <div class="project-image">
-                        <img src="assets/project1.png" alt="ViP Market">
-                        <div class="project-overlay">
-                            <a href="https://github.com/Vishal1pramanik" target="_blank" rel="noopener" class="overlay-btn">View on GitHub ↗</a>
-                        </div>
+                    <div class="project-image vip-market-logo">
+                        <img class="project-logo" src="assets/vip-market-logo.svg" alt="ViP Market logo">
                     </div>
                     <div class="project-content">
                         <div class="project-meta">
@@ -100,18 +99,16 @@
                         <p>Premium e-commerce and clothing marketplace with product browsing, shopping cart, variants, inventory management, checkout flow, and admin dashboard.</p>
                         <div class="tags"><span>React.js</span><span>Vite</span><span>Tailwind CSS</span><span>NestJS</span><span>PostgreSQL</span></div>
                         <div class="project-links">
-                            <a href="https://github.com/Vishal1pramanik" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a>
+                            <a href="https://vip-market.vercel.app/" target="_blank" rel="noopener" class="proj-btn">Live Demo ↗</a>
+                            <a href="https://github.com/Vishal1pramanik/VipMarket" target="_blank" rel="noopener" class="proj-btn ghost">GitHub ↗</a>
                         </div>
                     </div>
                 </article>
 
                 <!-- Leadash -->
                 <article class="project-card reveal">
-                    <div class="project-image">
-                        <img src="assets/project2.png" alt="Leadash">
-                        <div class="project-overlay">
-                            <a href="https://leadash-coral.vercel.app/" target="_blank" rel="noopener" class="overlay-btn">Live Demo ↗</a>
-                        </div>
+                    <div class="project-image leadash-logo">
+                        <img class="project-logo" src="assets/leadash-logo.svg" alt="Leadash logo">
                     </div>
                     <div class="project-content">
                         <div class="project-meta">
@@ -123,99 +120,208 @@
                         <div class="tags"><span>React</span><span>Tailwind CSS</span><span>JavaScript</span></div>
                         <div class="project-links">
                             <a href="https://leadash-coral.vercel.app/" target="_blank" rel="noopener" class="proj-btn">Live Demo ↗</a>
-                            <a href="https://github.com/Vishal1pramanik" target="_blank" rel="noopener" class="proj-btn ghost">GitHub</a>
+                            <a href="https://github.com/Vishal1pramanik/Leadash01" target="_blank" rel="noopener" class="proj-btn ghost">GitHub ↗</a>
                         </div>
                     </div>
                 </article>
 
-                <!-- FindBack -->
+                <!-- CampusLoop Digital Marketplace -->
                 <article class="project-card reveal">
-                    <div class="project-image placeholder-img">
-                        <div class="placeholder-graphic">
-                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-                            <span>FindBack</span>
-                        </div>
+                    <div class="project-image campusloop-logo">
+                        <img class="project-logo" src="assets/campusloop-logo.svg" alt="CampusLoop logo">
                     </div>
                     <div class="project-content">
                         <div class="project-meta">
-                            <span class="project-status concept">Concept</span>
-                            <span class="project-type">Web App</span>
-                        </div>
-                        <h3>FindBack</h3>
-                        <p>A lost-and-found platform that helps people report missing belongings and reconnect owners with found items through a smart discovery system.</p>
-                        <div class="tags"><span>React.js</span><span>Node.js</span><span>PostgreSQL</span></div>
-                        <div class="project-links">
-                            <a href="https://github.com/Vishal1pramanik" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- ClipForge AI -->
-                <article class="project-card reveal">
-                    <div class="project-image placeholder-img" style="--ph-color: var(--accent);">
-                        <div class="placeholder-graphic">
-                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 10l4.553-2.069A1 1 0 0 1 21 8.845v6.31a1 1 0 0 1-1.447.894L15 14M3 8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/></svg>
-                            <span>ClipForge AI</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-meta">
-                            <span class="project-status concept">Concept</span>
-                            <span class="project-type">SaaS / AI</span>
-                        </div>
-                        <h3>ClipForge AI</h3>
-                        <p>AI-powered video repurposing SaaS concept that converts permitted, user-owned video content into optimised short-form clips for social media.</p>
-                        <div class="tags"><span>React</span><span>Next.js</span><span>TypeScript</span><span>Python</span><span>FastAPI</span></div>
-                        <div class="project-links">
-                            <a href="https://github.com/Vishal1pramanik" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Student Expense Tracker -->
-                <article class="project-card reveal">
-                    <div class="project-image placeholder-img" style="--ph-color: var(--accent);">
-                        <div class="placeholder-graphic">
-                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                            <span>Expense Tracker</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-meta">
+                            <span class="project-status live">Live</span>
                             <span class="project-status academic">Academic</span>
-                            <span class="project-type">Python</span>
-                        </div>
-                        <h3>Student Expense Tracker</h3>
-                        <p>Python-based academic project that helps students record, categorise, and manage their daily expenses with simple reporting features.</p>
-                        <div class="tags"><span>Python</span><span>CLI App</span></div>
-                        <div class="project-links">
-                            <a href="https://github.com/Vishal1pramanik" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- CampusLoop -->
-                <article class="project-card reveal">
-                    <div class="project-image placeholder-img" style="--ph-color: var(--accent);">
-                        <div class="placeholder-graphic">
-                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                            <span>CampusLoop</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-meta">
-                            <span class="project-status academic">Academic</span>
-                            <span class="project-type">Web App</span>
+                            <span class="project-type">Digital Marketplace</span>
                         </div>
                         <h3>CampusLoop</h3>
-                        <p>Student-focused academic web application designed to streamline campus life — connecting students, organising resources, and simplifying academic workflows.</p>
-                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <p>A student-to-student marketplace to browse, buy, sell, and exchange useful items within a campus community.</p>
+                        <div class="tags"><span>Python</span><span>Django</span><span>SQLite</span></div>
                         <div class="project-links">
-                        <a href="https://github.com/Vishal1pramanik" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a>
+                            <a href="https://campus-loop-opal.vercel.app/" target="_blank" rel="noopener" class="proj-btn">Live Demo ↗</a>
+                            <a href="https://github.com/Vishal1pramanik/CampusLoop" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a>
                         </div>
                     </div>
                 </article>
 
+                <!-- The Digital Market -->
+                <article class="project-card reveal">
+                    <div class="project-image digital-market-logo">
+                        <img class="project-logo" src="assets/digital-market-logo.svg" alt="The Digital Market logo">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-status live">Live</span>
+                            <span class="project-type">E-Commerce</span>
+                        </div>
+                        <h3>The Digital Market</h3>
+                        <p>A full-stack e-commerce platform with a React and TypeScript frontend and a Node.js, Express, and MongoDB backend.</p>
+                        <div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span><span>Express</span><span>MongoDB</span></div>
+                        <div class="project-links">
+                            <a href="https://the-digital-market.vercel.app/" target="_blank" rel="noopener" class="proj-btn">Live Demo ↗</a>
+                            <a href="https://github.com/paraj8/the-digital-market" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- NOVA -->
+                <article class="project-card reveal">
+                    <div class="project-image placeholder-img" style="--ph-color: var(--accent);">
+                        <div class="placeholder-graphic">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/><path d="m19 14 .9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14z"/></svg>
+                            <span>NOVA</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-status live">Live</span>
+                            <span class="project-type">AI Landing Page</span>
+                        </div>
+                        <h3>NOVA</h3>
+                        <p>A responsive landing page concept for an AI productivity platform.</p>
+                        <div class="tags"><span>React</span><span>Vite</span><span>Tailwind CSS</span></div>
+                        <div class="project-links">
+                            <a href="https://nova-gray-three.vercel.app/" target="_blank" rel="noopener" class="proj-btn">Live Demo ↗</a>
+                            <a href="https://github.com/Vishal1pramanik/Nova" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- MyPortfolio -->
+                <article class="project-card reveal">
+                    <div class="project-image portfolio-logo">
+                        <img class="project-logo" src="assets/Logo.png" alt="Portfolio logo">
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-status live">Live</span>
+                            <span class="project-type">Portfolio Website</span>
+                        </div>
+                        <h3>MyPortfolio</h3>
+                        <p>Personal developer portfolio featuring project work, skills, and contact information.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <a href="https://vishal1pramanik.github.io/MyPortfolio/" target="_blank" rel="noopener" class="proj-btn">Live Demo ↗</a>
+                            <a href="https://github.com/Vishal1pramanik/MyPortfolio" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-alt" id="github-projects">
+        <div class="container">
+            <div class="section-heading reveal">
+                <p class="eyebrow">GITHUB REPOSITORIES</p>
+                <h2>GitHub projects</h2>
+                <span class="heading-line"></span>
+                <p class="section-subtitle">Browse the 10 remaining public repositories with project files; featured projects are listed above.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card github-project-card reveal">
+                    <div class="project-content">
+                        <div class="project-meta"><span class="project-type">Maths / Python</span></div>
+                        <h3>Vedic Maths Studio</h3>
+                        <p>A Python project demonstrating the Nikhilam Sutra with step-by-step calculations.</p>
+                        <div class="tags"><span>Python</span></div>
+                        <div class="project-links"><a href="https://github.com/Vishal1pramanik/Maths-CA-2-Sem-1-" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card github-project-card reveal">
+                    <div class="project-content">
+                        <div class="project-meta"><span class="project-type">Desktop App</span></div>
+                        <h3>CampusLoop Desktop</h3>
+                        <p>A Tkinter desktop version of the campus marketplace with item and exchange management.</p>
+                        <div class="tags"><span>Python</span><span>Tkinter</span></div>
+                        <div class="project-links"><a href="https://github.com/Vishal1pramanik/CampusLoop.py-only" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card github-project-card reveal">
+                    <div class="project-content">
+                        <div class="project-meta"><span class="project-type">SaaS Landing Page</span></div>
+                        <h3>Nexora</h3>
+                        <p>A fictional AI workflow platform presented as a responsive SaaS product website.</p>
+                        <div class="tags"><span>React</span><span>Vite</span><span>Tailwind CSS</span></div>
+                        <div class="project-links"><a href="https://github.com/Vishal1pramanik/Nexora" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card github-project-card reveal">
+                    <div class="project-content">
+                        <div class="project-meta"><span class="project-type">Web App</span></div>
+                        <h3>Portfolio</h3>
+                        <p>A React and Vite website project hosted from this repository.</p>
+                        <div class="tags"><span>React</span><span>Vite</span><span>JavaScript</span></div>
+                        <div class="project-links"><a href="https://github.com/Vishal1pramanik/portfolio" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card github-project-card reveal">
+                    <div class="project-content">
+                        <div class="project-meta"><span class="project-type">Resume Website</span></div>
+                        <h3>My Resume</h3>
+                        <p>A simple personal resume website presenting experience, skills, and education.</p>
+                        <div class="tags"><span>HTML</span><span>CSS</span></div>
+                        <div class="project-links"><a href="https://github.com/Vishal1pramanik/My-Resume" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card github-project-card reveal">
+                    <div class="project-content">
+                        <div class="project-meta"><span class="project-type">Early Web Project</span></div>
+                        <h3>Identity</h3>
+                        <p>A static biography page built with HTML and inline styling.</p>
+                        <div class="tags"><span>HTML</span></div>
+                        <div class="project-links"><a href="https://github.com/Vishal1pramanik/identity" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card github-project-card reveal">
+                    <div class="project-content">
+                        <div class="project-meta"><span class="project-type">Early Web Project</span></div>
+                        <h3>Modi-jji</h3>
+                        <p>A static HTML biography page and early web design exercise.</p>
+                        <div class="tags"><span>HTML</span></div>
+                        <div class="project-links"><a href="https://github.com/Vishal1pramanik/Modi-jji" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card github-project-card reveal">
+                    <div class="project-content">
+                        <div class="project-meta"><span class="project-type">Early Web Project</span></div>
+                        <h3>New</h3>
+                        <p>A basic personal website with introductory and services sections.</p>
+                        <div class="tags"><span>HTML</span></div>
+                        <div class="project-links"><a href="https://github.com/Vishal1pramanik/New" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card github-project-card reveal">
+                    <div class="project-content">
+                        <div class="project-meta"><span class="project-type">Early Web Project</span></div>
+                        <h3>V</h3>
+                        <p>An adventure-themed static web page with image and audio content.</p>
+                        <div class="tags"><span>HTML</span><span>Media</span></div>
+                        <div class="project-links"><a href="https://github.com/Vishal1pramanik/V" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a></div>
+                    </div>
+                </article>
+
+                <article class="project-card github-project-card reveal">
+                    <div class="project-content">
+                        <div class="project-meta"><span class="project-type">First Web Project</span></div>
+                        <h3>file11</h3>
+                        <p>An early HTML page with introductory content, services, images, and audio.</p>
+                        <div class="tags"><span>HTML</span><span>Audio</span></div>
+                        <div class="project-links"><a href="https://github.com/Vishal1pramanik/file11" target="_blank" rel="noopener" class="proj-btn">GitHub ↗</a></div>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
